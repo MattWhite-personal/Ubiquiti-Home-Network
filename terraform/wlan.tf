@@ -35,7 +35,7 @@ resource "unifi_wlan" "enterprise" {
   user_group_id = data.unifi_client_qos_rate.default.id
   wlan_band     = "5g"
   wlan_bands    = ["5g", "6g"]
-  mlo_enabled   = true
+  mlo_enabled   = false
   network_id    = data.unifi_network.lan_network.id
 
   wpa3 = {
